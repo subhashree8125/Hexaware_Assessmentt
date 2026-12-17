@@ -1,0 +1,8 @@
+HUB BINARY SEARCH TREE
+Insertion order: ['CHN', 'BLR', 'MUM', 'DEL', 'HYD', 'CBE', 'KOC']
+Tree height (edges): 4
+Search BLR: True
+Search PUN: False
+Sorted insertion order: ['BLR', 'CBE', 'CHN', 'DEL', 'HYD', 'KOC', 'MUM']
+Height after sorted insertion (edges): 6
+A sorted insertion order can make a BST unbalanced.

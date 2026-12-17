@@ -1,0 +1,9 @@
+CLAIM BINARY SEARCH TREE
+Inserted claim IDs: [105, 102, 110, 101, 104, 108, 115, 103]
+Inorder: [101, 102, 103, 104, 105, 108, 110, 115]
+Preorder: [105, 102, 101, 104, 103, 110, 108, 115]
+Postorder: [101, 103, 104, 102, 108, 115, 110, 105]
+Inorder gives sorted claim IDs.
+Search 108: True
+Search 999: False
+Search in empty tree: False

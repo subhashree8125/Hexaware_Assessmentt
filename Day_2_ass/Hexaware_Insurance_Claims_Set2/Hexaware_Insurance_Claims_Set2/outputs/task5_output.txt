@@ -1,0 +1,7 @@
+MERGE REGIONAL CLAIM LISTS
+Chennai: [101, 104, 108, 115, 120]
+Coimbatore: [102, 105, 109, 112, 125]
+Merged list: [101, 102, 104, 105, 108, 109, 112, 115, 120, 125]
+First list empty: [101, 103]
+Second list empty: [102, 104]
+Both lists empty: []

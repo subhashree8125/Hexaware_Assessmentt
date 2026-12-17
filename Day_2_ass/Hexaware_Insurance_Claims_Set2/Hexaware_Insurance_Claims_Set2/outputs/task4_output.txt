@@ -1,0 +1,6 @@
+CLAIM SPIKE ANALYSIS
+Daily claim counts: [75, 110, 125, 140, 90, 105, 115, 130, 80, 95, 120, 135]
+Longest consecutive busy days: 3
+Busy streak day positions: 2 to 4
+Empty input: (0, -1, -1)
+No spike: (0, -1, -1)

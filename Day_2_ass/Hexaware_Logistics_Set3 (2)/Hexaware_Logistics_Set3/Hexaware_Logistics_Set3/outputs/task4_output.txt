@@ -1,0 +1,5 @@
+DELIVERY WINDOW ANALYSIS
+Hourly parcel counts: [35, 40, 55, 70, 90, 110, 125, 105, 95, 80, 60, 45]
+Busiest 4-hour window: [110, 125, 105, 95]
+Highest average parcels per hour: 108.75
+Empty input: ([], 0)

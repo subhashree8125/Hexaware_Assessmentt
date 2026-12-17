@@ -1,0 +1,4 @@
+DELIVERY ROUTE PALINDROME CHECK
+CHN-BLR-CHN : False
+CHN/BLR/MUM : False
+Empty route: True

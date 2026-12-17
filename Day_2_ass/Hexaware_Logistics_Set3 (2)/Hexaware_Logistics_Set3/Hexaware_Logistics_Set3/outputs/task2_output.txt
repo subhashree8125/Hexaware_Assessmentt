@@ -1,0 +1,7 @@
+PARCEL TRACKING CHECK
+PKG1001 scan recorded at CHN
+PKG1002 scan recorded at BLR
+PKG1003 scan recorded at MUM
+PKG1001 scanned twice at CHN
+PKG1004 scan recorded at CHN
+PKG1002 scanned twice at BLR

@@ -1,0 +1,6 @@
+Task,Technique,Time Complexity,Space Complexity
+1,Binary Search Tree,Average O(log n) insert/search; worst O(n); traversal O(n),O(n)
+2,Hash table with chaining,Average O(1); worst O(n),O(n)
+3,Directed graph BFS and DFS,O(V + E),O(V + E)
+4,Consecutive-run scan,O(n),O(1)
+5,Two-pointer merge,O(n + m),O(n + m)

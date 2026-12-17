@@ -1,0 +1,6 @@
+Task,Algorithm,Time Complexity,Space Complexity
+1,BST,Average O(log n) insert/search; worst O(n); height O(n),O(n)
+2,Hash map,Average O(1) dictionary operation,O(p+s)
+3,BFS and DFS,O(V+E),O(V+E)
+4,Sliding window,O(n),O(1)
+5,Two pointers,O(n),O(n) for cleaned string

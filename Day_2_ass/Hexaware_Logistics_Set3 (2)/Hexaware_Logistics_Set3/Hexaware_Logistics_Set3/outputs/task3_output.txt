@@ -1,0 +1,16 @@
+LOGISTICS HUB ROUTES
+Adjacency list:
+CHN : ['BLR', 'HYD']
+BLR : ['MUM', 'CBE']
+MUM : ['DEL']
+DEL : ['KOC']
+HYD : ['DEL', 'CBE']
+CBE : ['KOC']
+KOC : ['PUN']
+PUN : ['AMD']
+AMD : ['JAI']
+JAI : []
+Route with fewest hops from CHN to KOC:
+['CHN', 'BLR', 'CBE', 'KOC']
+Hubs reachable from central depot CHN:
+['CHN', 'BLR', 'MUM', 'DEL', 'KOC', 'PUN', 'AMD', 'JAI', 'CBE', 'HYD']

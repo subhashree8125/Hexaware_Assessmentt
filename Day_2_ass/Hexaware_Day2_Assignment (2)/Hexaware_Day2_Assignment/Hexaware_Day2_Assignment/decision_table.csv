@@ -1,0 +1,6 @@
+Problem,Data structure or pattern,Reason
+Product category browsing,Binary Search Tree,Maintains alphabetical ordering and supports search
+SKU lookup,Hash table with chaining / Python dictionary,Supports key-based lookup and demonstrates collision handling
+Microservice deployment,Directed graph with BFS and DFS topological sorting,Represents ordering constraints and detects cycles
+Peak traffic,Fixed-size sliding window,Updates each window in constant time after the first window
+Gift-card matching,Two pointers,Uses sorted input to move toward the target sum efficiently

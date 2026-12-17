@@ -1,0 +1,5 @@
+CLAIM APPROVAL GRAPH
+Shortest path: ['Registration', 'Review', 'Settlement']
+Loop present: False
+Loop after adding Settlement -> Assessment: True
+Path in empty graph: []
