@@ -1,0 +1,103 @@
+INSURANCE PREMIUM DETAILS
+--------------------------------
+Applicant: Arun
+Age: 25
+BMI: 20.76
+BMI Category: Normal
+Smoker: no
+Policy Term: 5 years
+Base Premium: Rs. 4000
+BMI Loading: 0 %
+Smoker Loading: 0 %
+Final Premium: Rs. 4000
+--------------------------------
+Applicant: Priya
+Age: 35
+BMI: 25.71
+BMI Category: Overweight
+Smoker: yes
+Policy Term: 10 years
+Base Premium: Rs. 7500
+BMI Loading: 10.0 %
+Smoker Loading: 25.0 %
+Final Premium: Rs. 10125.0
+--------------------------------
+Applicant: Kumar
+Age: 48
+BMI: 27.76
+BMI Category: Overweight
+Smoker: no
+Policy Term: 15 years
+Base Premium: Rs. 14000
+BMI Loading: 10.0 %
+Smoker Loading: 0 %
+Final Premium: Rs. 15400.0
+--------------------------------
+Applicant: Divya
+Age: 29
+BMI: 16.53
+BMI Category: Underweight
+Smoker: no
+Policy Term: 10 years
+Base Premium: Rs. 6000
+BMI Loading: 5.0 %
+Smoker Loading: 0 %
+Final Premium: Rs. 6300.0
+--------------------------------
+Applicant: Ravi
+Age: 55
+BMI: 32.87
+BMI Category: Obese
+Smoker: yes
+Policy Term: 5 years
+Base Premium: Rs. 7000
+BMI Loading: 20.0 %
+Smoker Loading: 25.0 %
+Final Premium: Rs. 10150.0
+--------------------------------
+Applicant: Meena
+Age: 42
+BMI: 25.39
+BMI Category: Overweight
+Smoker: no
+Policy Term: 15 years
+Base Premium: Rs. 10000
+BMI Loading: 10.0 %
+Smoker Loading: 0 %
+Final Premium: Rs. 11000.0
+--------------------------------
+Applicant: Suresh
+Age: 63
+BMI: 25.95
+BMI Category: Overweight
+Smoker: yes
+Policy Term: 10 years
+Base Premium: Rs. 13500
+BMI Loading: 10.0 %
+Smoker Loading: 25.0 %
+Final Premium: Rs. 18225.0
+Vijay - Ineligible
+
+BATCH VALIDATION
+Invalid applicant found: Vijay
+Batch validation stopped.
+
+VALID BATCH CHECK
+All applicants are valid.
+
+TYPE CONVERSION ERRORS
+String to integer conversion failed: ValueError.
+Empty input conversion failed: ValueError.
+Successful conversion: 25
+
+ERRORS:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
